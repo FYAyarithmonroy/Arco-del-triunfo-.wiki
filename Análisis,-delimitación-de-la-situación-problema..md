@@ -1,1 +1,2 @@
-Bsbssb
+Para delimitar la situación problema tenemos que tener en cuenta los factores como son los turistas el problema del tráfico y problema de la delincuencia, marchas entre otro problema ya que esto podría ocasionar 
+Que el monumento pueda perder su reconocimiento histórico en la ciudad.
