@@ -4,9 +4,11 @@
 ***
 ### Integrantes:
 
-Yarith jasneidy Monroy delgado:  
+Yarith Jasneidy Monroy Delgado:  
 
-Yeferson stiven londoño: 
+Yeferson Stiven Londoño: 
+
+Jhon Esteban García Florez
 
 
 ***
