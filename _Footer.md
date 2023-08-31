@@ -1,0 +1,1 @@
+también podría generar una gran disminución en los ingresos de turismo del pais y podría generar problemas en la economía del pais 
