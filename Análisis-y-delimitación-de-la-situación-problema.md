@@ -1,0 +1,2 @@
+Para delimitar la situación problema tenemos que tener en cuenta los factores como son los turistas, el problema del trafico y problema de la delincuencia, entre otros problemas ya que esto podría ocasionar que el monumento pueda perder su reconocimiento histórico en la oscuridad.
+y también hay que mencionar el posible declive de los ingresos de turismo en el pais así disminuyendo en cierto grado la economía del pais.
