@@ -3,4 +3,4 @@ El Arco de Triunfo fue inaugurado en 1836 por el rey Louis-Philippe, quien lo de
 El Arco del Triunfo es considerado uno de los monumentos más famosos de París, el Arco de Triunfo fue construido por orden de Napoleón Bonaparte para conmemorar la victoria en la batalla de Austerlitz, y se inauguró 30 años después, el 29 de julio de 1836.
 
 ¿por qué fue creado el Arco de Triunfo?
-El Arco del Triunfo sirve como homenaje para todos los que lucharon y murieron durante la Revolución Francesa y las guerras napoleónicas.
+El Arco del Triunfo fue creado como homenaje para todos los que lucharon y murieron durante la Revolución Francesa y las guerras napoleónicas.
