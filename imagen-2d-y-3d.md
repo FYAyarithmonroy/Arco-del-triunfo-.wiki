@@ -1,3 +1,5 @@
 ![IMG-20230901-WA0012](https://github.com/FYAyarithmonroy/Arco-del-triunfo-/assets/101750825/8beaafc4-29e3-450a-a1e4-d3627f50d253)
 ![IMG-20230901-WA0010](https://github.com/FYAyarithmonroy/Arco-del-triunfo-/assets/101750825/c90d9652-a70d-4afe-add4-eab10d89e772)
 ![IMG-20230901-WA0008](https://github.com/FYAyarithmonroy/Arco-del-triunfo-/assets/101750825/bce8aff9-7cef-4bf2-b31c-641acc307994)
+![IMG_20230831_105621](https://github.com/FYAyarithmonroy/Arco-del-triunfo-/assets/101750825/4297496a-d3df-4cc8-9409-c57c37cf3384)
+![IMG_20230831_105627](https://github.com/FYAyarithmonroy/Arco-del-triunfo-/assets/101750825/17641e40-6b00-4099-a1b4-140aa89d4e5d)
